@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -90,6 +90,9 @@
         footer { background: var(--primary); color: #94a3b8; text-align: center; padding: 3rem 5%; margin-top: 5rem; font-size: 0.9rem; }
         footer p { max-width: 720px; margin: 0.5rem auto; }
         @media (max-width: 600px) { .hero h1 { font-size: 2.1rem; } }
+            #globalDest { flex: 2.5 !important; min-width: 260px !important; }
+        #guests { min-width: 145px !important; }
+        .live-search-bar { max-width: 1020px !important; }
     </style>
 </head>
 <body>
@@ -120,10 +123,10 @@
             <input type="date" id="checkIn" title="Check-in">
             <input type="date" id="checkOut" title="Check-out">
             <select id="guests">
-                <option value="1">1 Guest</option>
-                <option value="2" selected>2 Guests</option>
-                <option value="3">3 Guests</option>
-                <option value="4">4+ Guests</option>
+                <option value="1" data-en="1 Guest" data-es="1 Huésped">1 Guest</option>
+                <option value="2" selected data-en="2 Guests" data-es="2 Huéspedes">2 Guests</option>
+                <option value="3" data-en="3 Guests" data-es="3 Huéspedes">3 Guests</option>
+                <option value="4" data-en="4+ Guests" data-es="4+ Huéspedes">4+ Guests</option>
             </select>
             <button type="submit" class="live-search-btn" data-en="Search Deals" data-es="Buscar Ofertas">Search Deals</button>
         </form>
@@ -507,3 +510,4 @@
     </script>
 </body>
 </html>
+

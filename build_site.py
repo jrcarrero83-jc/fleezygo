@@ -13,6 +13,17 @@ TRAVELPAYOUTS_SCRIPT = """
           document.head.appendChild(script);
       })();
     </script>
+    <script>
+      (function (s, t, a, y, twenty, two) {
+        s.Stay22 = s.Stay22 || {};
+        s.Stay22.params = { lmaID: '6b36f9dcd66174e7aae1f0f6' };
+        twenty = t.createElement(a);
+        two = t.getElementsByTagName(a)[0];
+        twenty.async = 1;
+        twenty.src = y;
+        two.parentNode.insertBefore(twenty, two);
+      })(window, document, 'script', 'https://lma.stay22.com/letmeallez.js');
+    </script>
 """
 
 # ==============================================================================
@@ -25,7 +36,7 @@ STAYS = [
         "price": 32,
         "loc_en": "San Juan del Sur, Nicaragua", "loc_es": "San Juan del Sur, Nicaragua",
         "name": "Hola Ola Hostel",
-        "img": "https://unsplash.com",
+        "img": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80",
         "perks_en": ["Ocean view pool & hammocks", "Free shuttle to town & beaches", "Fast WiFi & social dinners"],
         "perks_es": ["Piscina con vista al mar y hamacas", "Transporte gratis al pueblo y playas", "WiFi rápido y cenas sociales"],
         "query": "Hola+Ola+Hostel+San+Juan+del+Sur"
@@ -36,7 +47,7 @@ STAYS = [
         "price": 35,
         "loc_en": "Antigua, Guatemala", "loc_es": "Antigua, Guatemala",
         "name": "Maya Papaya Hostel",
-        "img": "https://unsplash.com",
+        "img": "https://images.unsplash.com/photo-1518780664697-55e3ad937233?auto=format&fit=crop&w=800&q=80",
         "perks_en": ["Lush garden courtyard & bar", "Gourmet breakfast included", "Steps from Central Park"],
         "perks_es": ["Patio con jardín exuberante y bar", "Desayuno gourmet incluido", "A pasos del Parque Central"],
         "query": "Maya+Papaya+Antigua+Guatemala"
@@ -47,7 +58,7 @@ STAYS = [
         "price": 44,
         "loc_en": "Bocas del Toro, Panama", "loc_es": "Bocas del Toro, Panamá",
         "name": "Selina Bocas del Toro",
-        "img": "https://unsplash.com",
+        "img": "https://images.unsplash.com/photo-1540541338287-41700207dee6?auto=format&fit=crop&w=800&q=80",
         "perks_en": ["Overwater deck & ocean access", "Coworking space & yoga classes", "Heart of Isla Colón"],
         "perks_es": ["Terraza sobre el mar y acceso al agua", "Espacio coworking y clases de yoga", "En el corazón de Isla Colón"],
         "query": "Selina+Bocas+del+Toro"
@@ -58,7 +69,7 @@ STAYS = [
         "price": 38,
         "loc_en": "Madrid, Spain", "loc_es": "Madrid, España",
         "name": "The Hat Madrid",
-        "img": "https://unsplash.com",
+        "img": "https://images.unsplash.com/photo-1555854877-bab0e564b8d5?auto=format&fit=crop&w=800&q=80",
         "perks_en": ["Rooftop bar & social vibe", "2 mins walk from Plaza Mayor", "High-speed fiber WiFi"],
         "perks_es": ["Terraza en azotea y buen ambiente", "A 2 min caminando de Plaza Mayor", "WiFi de fibra óptica rápido"],
         "query": "The+Hat+Madrid"
@@ -69,7 +80,7 @@ STAYS = [
         "price": 52,
         "loc_en": "Medellín, Colombia", "loc_es": "Medellín, Colombia",
         "name": "Los Patios Hostel Boutique",
-        "img": "https://unsplash.com",
+        "img": "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=800&q=80",
         "perks_en": ["Dedicated coworking spaces", "Rooftop pool & gym in El Poblado", "Private suites & luxury dorms"],
         "perks_es": ["Espacios dedicados de coworking", "Piscina en azotea y gimnasio en El Poblado", "Suites privadas y habitaciones compartidas"],
         "query": "Los+Patios+Hostel+Medellin"
@@ -80,7 +91,7 @@ STAYS = [
         "price": 65,
         "loc_en": "Lisbon, Portugal", "loc_es": "Lisboa, Portugal",
         "name": "Selina Secret Garden Lisbon",
-        "img": "https://unsplash.com",
+        "img": "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&w=800&q=80",
         "perks_en": ["Quiet garden & outdoor pool", "Ergonomic desks & fast internet", "Heart of Cais do Sodré"],
         "perks_es": ["Jardín tranquilo y piscina exterior", "Escritorios ergonómicos e internet rápido", "En el corazón de Cais do Sodré"],
         "query": "Selina+Secret+Garden+Lisbon"
@@ -91,7 +102,7 @@ STAYS = [
         "price": 48,
         "loc_en": "Tulum, Mexico", "loc_es": "Tulum, México",
         "name": "Mayan Monkey Tulum",
-        "img": "https://unsplash.com",
+        "img": "https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=800&q=80",
         "perks_en": ["Tropical pool & chill lounge", "Coworking area with AC", "10 mins bike ride to the beach"],
         "perks_es": ["Piscina tropical y zona lounge", "Área de coworking con aire acondicionado", "A 10 min en bicicleta de la playa"],
         "query": "Mayan+Monkey+Tulum"
@@ -102,7 +113,7 @@ STAYS = [
         "price": 42,
         "loc_en": "Canggu, Bali, Indonesia", "loc_es": "Canggu, Bali, Indonesia",
         "name": "Kos One Hostel",
-        "img": "https://unsplash.com",
+        "img": "https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=800&q=80",
         "perks_en": ["Resort-style lagoon pool", "Rice field sunset views", "Walkable to top cafes & surf"],
         "perks_es": ["Piscina estilo resort", "Vistas al atardecer en los arrozales", "Cerca de los mejores cafés y surf"],
         "query": "Kos+One+Hostel+Canggu"
@@ -113,7 +124,7 @@ STAYS = [
         "price": 58,
         "loc_en": "Barcelona, Spain", "loc_es": "Barcelona, España",
         "name": "Generator Barcelona",
-        "img": "https://unsplash.com",
+        "img": "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?auto=format&fit=crop&w=800&q=80",
         "perks_en": ["Located in trendy Gràcia district", "Private rooms & stylish lounges", "24/7 reception & fast WiFi"],
         "perks_es": ["Ubicado en el barrio de Gràcia", "Habitaciones privadas y salones modernos", "Recepción 24/7 y WiFi rápido"],
         "query": "Generator+Barcelona"
@@ -124,7 +135,7 @@ STAYS = [
         "price": 45,
         "loc_en": "Mexico City, Mexico", "loc_es": "Ciudad de México, México",
         "name": "Casa Pepe Boutique Hostel",
-        "img": "https://unsplash.com",
+        "img": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=800&q=80",
         "perks_en": ["Historic Center steps from Zócalo", "Rooftop taco bar & live music", "Breakfast included & comfy beds"],
         "perks_es": ["Centro Histórico a pasos del Zócalo", "Terraza con tacos y música en vivo", "Desayuno incluido y camas cómodas"],
         "query": "Casa+Pepe+Mexico+City"
@@ -135,7 +146,7 @@ STAYS = [
         "price": 34,
         "loc_en": "Bangkok, Thailand", "loc_es": "Bangkok, Tailandia",
         "name": "Bed Station Hostel Khaosan",
-        "img": "https://unsplash.com",
+        "img": "https://images.unsplash.com/photo-1563911302283-d2bc129e7570?auto=format&fit=crop&w=800&q=80",
         "perks_en": ["Outdoor pool & sun deck", "Industrial luxury design", "Quiet sleep pods & strong AC"],
         "perks_es": ["Piscina exterior y solárium", "Diseño industrial de lujo", "Cápsulas silenciosas y aire acondicionado"],
         "query": "Bed+Station+Hostel+Khaosan+Bangkok"
@@ -146,7 +157,7 @@ STAYS = [
         "price": 62,
         "loc_en": "Rome, Italy", "loc_es": "Roma, Italia",
         "name": "The RomeHello",
-        "img": "https://unsplash.com",
+        "img": "https://images.unsplash.com/photo-1529290130-4ca3753253ae?auto=format&fit=crop&w=800&q=80",
         "perks_en": ["10 mins walk to Trevi Fountain", "Garden courtyard & table tennis", "Spacious private & shared rooms"],
         "perks_es": ["A 10 min caminando de la Fontana di Trevi", "Patio ajardinado y zonas de ocio", "Habitaciones amplias privadas y compartidas"],
         "query": "The+RomeHello+Rome"
@@ -157,7 +168,7 @@ STAYS = [
         "price": 55,
         "loc_en": "Santa Teresa, Costa Rica", "loc_es": "Santa Teresa, Costa Rica",
         "name": "Selina Santa Teresa North",
-        "img": "https://unsplash.com",
+        "img": "https://images.unsplash.com/photo-1499793983690-e29da59ef1c2?auto=format&fit=crop&w=800&q=80",
         "perks_en": ["Steps from world-class surf beach", "Jungle coworking & yoga deck", "Pool & wellness restaurant"],
         "perks_es": ["A pasos de playa de surf de clase mundial", "Coworking en la selva y terraza de yoga", "Piscina y restaurante saludable"],
         "query": "Selina+Santa+Teresa+North"
@@ -168,7 +179,7 @@ STAYS = [
         "price": 75,
         "loc_en": "Amsterdam, Netherlands", "loc_es": "Ámsterdam, Países Bajos",
         "name": "ClinkNOORD Hostel",
-        "img": "https://unsplash.com",
+        "img": "https://images.unsplash.com/photo-1512918728675-ed5a9ecdebfd?auto=format&fit=crop&w=800&q=80",
         "perks_en": ["Free 3-min ferry to Central Station", "1920s laboratory turned design hotel", "Live music & quiet study areas"],
         "perks_es": ["Ferry gratis de 3 min a Estación Central", "Edificio histórico renovado de diseño", "Música en vivo y zonas tranquilas"],
         "query": "ClinkNOORD+Amsterdam"
@@ -179,7 +190,7 @@ STAYS = [
         "price": 46,
         "loc_en": "Tokyo, Japan", "loc_es": "Tokio, Japón",
         "name": "The Millennials Shibuya",
-        "img": "https://unsplash.com",
+        "img": "https://images.unsplash.com/photo-1503899036084-c55cdd92da26?auto=format&fit=crop&w=800&q=80",
         "perks_en": ["High-tech reclining smart beds", "Heart of Shibuya Crossing", "Free evening beer & coworking lounge"],
         "perks_es": ["Camas inteligentes reclinables", "En el corazón de Shibuya", "Cerveza gratis por la tarde y coworking"],
         "query": "The+Millennials+Shibuya+Tokyo"
@@ -207,7 +218,7 @@ for s in STAYS:
                             <li data-en="• {s['perks_en'][2]}" data-es="• {s['perks_es'][2]}">• {s['perks_en'][2]}</li>
                         </ul>
                     </div>
-                    <a href="https://booking.com{s['query']}" target="_blank" rel="nofollow noopener" class="btn" data-en="Check Availability & Deals →" data-es="Ver Disponibilidad y Ofertas →">Check Availability & Deals →</a>
+                    <a href="https://www.booking.com/searchresults.html?ss={s['query']}" target="_blank" rel="nofollow noopener" class="btn" data-en="Check Availability & Deals →" data-es="Ver Disponibilidad y Ofertas →">Check Availability & Deals →</a>
                 </div>
             </article>
 """
@@ -219,6 +230,7 @@ html_template = f"""<!DOCTYPE html>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>FleezyGo | Handpicked Stays, Hostels & Hotels Worldwide</title>
     <meta name="description" content="Escape easy, sleep better. Discover curated hostels, boutique hotels, and work-friendly stays across Europe, the Americas, and Asia.">
+    <meta name="author" content="Junior Carrero - Founder & CEO, FleezyGo">
     {TRAVELPAYOUTS_SCRIPT}
     <style>
         :root {{
@@ -248,8 +260,10 @@ html_template = f"""<!DOCTYPE html>
         .badge-bar {{ display: flex; justify-content: center; gap: 0.8rem; flex-wrap: wrap; font-size: 0.85rem; color: #94a3b8; }}
         .badge-bar span {{ background: rgba(255,255,255,0.08); padding: 0.4rem 0.9rem; border-radius: 20px; }}
 
-        .search-box {{ max-width: 560px; margin: 2rem auto 0; }}
-        .search-box input {{ width: 100%; padding: 1rem 1.3rem; border-radius: 12px; border: none; font-size: 1rem; outline: none; box-shadow: 0 8px 25px rgba(0,0,0,0.25); }}
+                .live-search-bar {{ background: #ffffff; padding: 0.7rem; border-radius: 14px; max-width: 860px; margin: 2rem auto 0; display: grid; grid-template-columns: 2fr 1.2fr 1.2fr 0.9fr 1.2fr; gap: 0.6rem; box-shadow: 0 12px 30px rgba(0,0,0,0.3); }}
+        .live-search-bar input, .live-search-bar select {{ width: 100%; padding: 0.85rem 0.9rem; border: 1px solid #e2e8f0; border-radius: 9px; font-size: 0.95rem; color: var(--primary); outline: none; background: #f8fafc; }}
+        .live-search-btn {{ background: var(--accent); color: #fff; border: none; border-radius: 9px; font-weight: 800; font-size: 1rem; cursor: pointer; padding: 0.85rem 1.2rem; }}
+        @media (max-width: 820px) {{ .live-search-bar {{ grid-template-columns: 1fr; }} }}
 
         .container {{ max-width: 1180px; margin: 3rem auto; padding: 0 5%; }}
         .top-bar {{ display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 1rem; margin-bottom: 2rem; }}
@@ -280,12 +294,15 @@ html_template = f"""<!DOCTYPE html>
         footer {{ background: var(--primary); color: #94a3b8; text-align: center; padding: 3rem 5%; margin-top: 5rem; font-size: 0.9rem; }}
         footer p {{ max-width: 720px; margin: 0.5rem auto; }}
         @media (max-width: 600px) {{ .hero h1 {{ font-size: 2.1rem; }} }}
+            #globalDest { flex: 2.5 !important; min-width: 260px !important; }
+        #guests { min-width: 145px !important; }
+        .live-search-bar { max-width: 1020px !important; }
     </style>
 </head>
 <body>
 
     <header>
-        <a href="#" class="logo">Fleezy<span>Go</span></a>
+        <a href="/" class="logo">Fleezy<span>Go</span></a>
         <div class="nav-group">
             <nav>
                 <a href="#featured" data-en="Explore Stays" data-es="Explorar Estancias">Explore Stays</a>
@@ -305,12 +322,18 @@ html_template = f"""<!DOCTYPE html>
             <span data-en="✓ Best Price Deals" data-es="✓ Mejores Ofertas">✓ Best Price Deals</span>
             <span data-en="✓ Global Selection" data-es="✓ Selección Global">✓ Global Selection</span>
         </div>
-        <div class="search-box">
-            <input type="text" id="searchInput" onkeyup="applyFilters()"
-                   placeholder="Search city, country or stay (e.g. Madrid, Bali, Tulum)..."
-                   data-placeholder-en="Search city, country or stay (e.g. Madrid, Bali, Tulum)..."
-                   data-placeholder-es="Busca ciudad, país o alojamiento (ej. Madrid, Bali, Tulum)...">
-        </div>
+                <form class="live-search-bar" onsubmit="searchGlobalHotels(event)">
+            <input type="text" id="globalDest" required placeholder="Where are you going? (e.g. Paris, Tokyo, Madrid)" data-placeholder-en="Where are you going? (e.g. Paris, Tokyo, Madrid)" data-placeholder-es="¿A dónde viajas? (ej. París, Tokio, Madrid)">
+            <input type="date" id="checkIn" title="Check-in">
+            <input type="date" id="checkOut" title="Check-out">
+            <select id="guests">
+                <option value="1" data-en="1 Guest" data-es="1 Huésped">1 Guest</option>
+                <option value="2" selected data-en="2 Guests" data-es="2 Huéspedes">2 Guests</option>
+                <option value="3" data-en="3 Guests" data-es="3 Huéspedes">3 Guests</option>
+                <option value="4" data-en="4+ Guests" data-es="4+ Huéspedes">4+ Guests</option>
+            </select>
+            <button type="submit" class="live-search-btn" data-en="Search Deals" data-es="Buscar Ofertas">Search Deals</button>
+        </form>
     </section>
 
     <main class="container" id="featured">
@@ -334,51 +357,74 @@ html_template = f"""<!DOCTYPE html>
     </main>
 
     <footer>
-        <p><strong>FleezyGo.com</strong> — <span data-en="Curated Stays & Smart Travel Guides." data-es="Estancias Seleccionadas y Guías de Viaje Inteligentes.">Curated Stays & Smart Travel Guides.</span></p>
+        <p><strong>&copy; 2026 FleezyGo.com.</strong> <span data-en="All rights reserved. Founded & Led by Junior Carrero (CEO)." data-es="Todos los derechos reservados. Fundado y dirigido por Junior Carrero (CEO).">All rights reserved. Founded & Led by Junior Carrero (CEO).</span></p>
         <p style="font-size: 0.8rem; margin-top: 0.8rem;" data-en="Affiliate Disclosure: FleezyGo participates in travel affiliate programs. When you book through our links, we may earn a small commission at no extra cost to you." data-es="Divulgación de Afiliados: FleezyGo participa en programas de afiliados de viajes. Cuando reservas a través de nuestros enlaces, podemos ganar una pequeña comisión sin costo adicional para ti.">Affiliate Disclosure: FleezyGo participates in travel affiliate programs. When you book through our links, we may earn a small commission at no extra cost to you.</p>
     </footer>
 
     <script>
-        let currentLang = 'en';
-        let currentRegion = 'all';
+        var currentLang = 'en';
+        var currentRegion = 'all';
+
+        window.addEventListener('DOMContentLoaded', function() {{
+            var today = new Date();
+            var t1 = new Date(today); t1.setDate(today.getDate() + 1);
+            var t2 = new Date(today); t2.setDate(today.getDate() + 4);
+            var ci = document.getElementById('checkIn');
+            var co = document.getElementById('checkOut');
+            if (ci) ci.value = t1.toISOString().split('T')[0];
+            if (co) co.value = t2.toISOString().split('T')[0];
+        }});
+
+        function searchGlobalHotels(e) {{
+            e.preventDefault();
+            var dest = encodeURIComponent(document.getElementById('globalDest').value.trim());
+            var ci = document.getElementById('checkIn').value;
+            var co = document.getElementById('checkOut').value;
+            var g = document.getElementById('guests').value;
+            window.open('https://www.booking.com/searchresults.html?ss=' + dest + '&checkin=' + ci + '&checkout=' + co + '&group_adults=' + g, '_blank', 'noopener');
+        }}
 
         function toggleLanguage() {{
-            currentLang = currentLang === 'en' ? 'es' : 'en';
-            document.getElementById('langToggle').innerText = currentLang === 'en' ? '🌐 ES' : '🌐 EN';
-            document.querySelectorAll('[data-en]').forEach(el => {{
-                el.innerText = el.getAttribute('data-' + currentLang);
-            }});
-            const searchInput = document.getElementById('searchInput');
-            searchInput.placeholder = searchInput.getAttribute('data-placeholder-' + currentLang);
+            currentLang = (currentLang === 'en') ? 'es' : 'en';
+            var btn = document.getElementById('langToggle');
+            if (btn) btn.innerText = (currentLang === 'en') ? '🌐 ES' : '🌐 EN';
+            
+            var elementos = document.querySelectorAll('[data-en]');
+            for (var i = 0; i < elementos.length; i++) {{
+                var el = elementos[i];
+                var texto = el.getAttribute('data-' + currentLang);
+                if (texto) el.innerText = texto;
+            }}
+            
+            var searchInput = document.getElementById('globalDest');
+            if (searchInput) {{
+                searchInput.placeholder = searchInput.getAttribute('data-placeholder-' + currentLang);
+            }}
         }}
 
         function setRegion(region, btn) {{
             currentRegion = region;
-            document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
-            btn.classList.add('active');
-            applyFilters();
-        }}
-
-        function applyFilters() {{
-            const query = document.getElementById('searchInput').value.toLowerCase();
-            const cards = document.querySelectorAll('.card');
-            let visible = 0;
-
-            cards.forEach(card => {{
-                const text = card.innerText.toLowerCase();
-                const region = card.getAttribute('data-region');
-                const matchesSearch = text.includes(query);
-                const matchesRegion = (currentRegion === 'all' || region === currentRegion);
-
-                if (matchesSearch && matchesRegion) {{
+            var botones = document.querySelectorAll('.filter-btn');
+            for (var i = 0; i < botones.length; i++) {{
+                botones[i].classList.remove('active');
+            }}
+            if (btn) btn.classList.add('active');
+            
+            var cards = document.querySelectorAll('.card');
+            var visible = 0;
+            for (var j = 0; j < cards.length; j++) {{
+                var card = cards[j];
+                var cardReg = card.getAttribute('data-region');
+                if (currentRegion === 'all' || cardReg === currentRegion) {{
                     card.style.display = 'flex';
                     visible++;
                 }} else {{
                     card.style.display = 'none';
                 }}
-            }});
-
-            document.getElementById('noResults').style.display = visible === 0 ? 'block' : 'none';
+            }}
+            
+            var noRes = document.getElementById('noResults');
+            if (noRes) noRes.style.display = (visible === 0) ? 'block' : 'none';
         }}
     </script>
 </body>
@@ -388,6 +434,7 @@ html_template = f"""<!DOCTYPE html>
 with open("index.html", "w", encoding="utf-8") as f:
     f.write(html_template)
 
-print(f"Exito: se genero index.html con {len(STAYS)} alojamientos.")
+print("Exito total: index.html limpio generado.")
+
 
 
