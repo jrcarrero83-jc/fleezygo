@@ -55,8 +55,10 @@
         .badge-bar { display: flex; justify-content: center; gap: 0.8rem; flex-wrap: wrap; font-size: 0.85rem; color: #94a3b8; }
         .badge-bar span { background: rgba(255,255,255,0.08); padding: 0.4rem 0.9rem; border-radius: 20px; }
 
-        .search-box { max-width: 560px; margin: 2rem auto 0; }
-        .search-box input { width: 100%; padding: 1rem 1.3rem; border-radius: 12px; border: none; font-size: 1rem; outline: none; box-shadow: 0 8px 25px rgba(0,0,0,0.25); }
+                .live-search-bar { background: #ffffff; padding: 0.7rem; border-radius: 14px; max-width: 860px; margin: 2rem auto 0; display: grid; grid-template-columns: 2fr 1.2fr 1.2fr 0.9fr 1.2fr; gap: 0.6rem; box-shadow: 0 12px 30px rgba(0,0,0,0.3); }
+        .live-search-bar input, .live-search-bar select { width: 100%; padding: 0.85rem 0.9rem; border: 1px solid #e2e8f0; border-radius: 9px; font-size: 0.95rem; color: var(--primary); outline: none; background: #f8fafc; }
+        .live-search-btn { background: var(--accent); color: #fff; border: none; border-radius: 9px; font-weight: 800; font-size: 1rem; cursor: pointer; padding: 0.85rem 1.2rem; }
+        @media (max-width: 820px) { .live-search-bar { grid-template-columns: 1fr; } }
 
         .container { max-width: 1180px; margin: 3rem auto; padding: 0 5%; }
         .top-bar { display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 1rem; margin-bottom: 2rem; }
@@ -112,12 +114,18 @@
             <span data-en="✓ Best Price Deals" data-es="✓ Mejores Ofertas">✓ Best Price Deals</span>
             <span data-en="✓ Global Selection" data-es="✓ Selección Global">✓ Global Selection</span>
         </div>
-        <div class="search-box">
-            <input type="text" id="searchInput" onkeyup="applyFilters()"
-                   placeholder="Search city, country or stay (e.g. Madrid, Bali, Tulum)..."
-                   data-placeholder-en="Search city, country or stay (e.g. Madrid, Bali, Tulum)..."
-                   data-placeholder-es="Busca ciudad, país o alojamiento (ej. Madrid, Bali, Tulum)...">
-        </div>
+                <form class="live-search-bar" onsubmit="searchGlobalHotels(event)">
+            <input type="text" id="globalDest" required placeholder="Where are you going? (e.g. Paris, Tokyo, Madrid)" data-placeholder-en="Where are you going? (e.g. Paris, Tokyo, Madrid)" data-placeholder-es="¿A dónde viajas? (ej. París, Tokio, Madrid)">
+            <input type="date" id="checkIn" title="Check-in">
+            <input type="date" id="checkOut" title="Check-out">
+            <select id="guests">
+                <option value="1">1 Guest</option>
+                <option value="2" selected>2 Guests</option>
+                <option value="3">3 Guests</option>
+                <option value="4">4+ Guests</option>
+            </select>
+            <button type="submit" class="live-search-btn" data-en="Search Deals" data-es="Buscar Ofertas">Search Deals</button>
+        </form>
     </section>
 
     <main class="container" id="featured">
@@ -137,7 +145,7 @@
         <div class="grid">
             
             <article class="card" data-region="americas">
-                <div class="card-img" style="background-image: url('https://unsplash.com');">
+                <div class="card-img" style="background-image: url('https://images.https://unsplash.comphoto-1555854877-bab0e564b8d5?auto=format&fit=crop&w=800&q=80');">
                     <span class="tag" data-en="Surf & Ocean Views" data-es="Surf y Vista al Mar">Surf & Ocean Views</span>
                     <span class="price-badge" data-en="From $32/night" data-es="Desde $32/noche">From $32/night</span>
                 </div>
@@ -151,12 +159,12 @@
                             <li data-en="• Fast WiFi & social dinners" data-es="• WiFi rápido y cenas sociales">• Fast WiFi & social dinners</li>
                         </ul>
                     </div>
-                    <a href="https://booking.comHola+Ola+Hostel+San+Juan+del+Sur" target="_blank" rel="nofollow noopener" class="btn" data-en="Check Availability & Deals →" data-es="Ver Disponibilidad y Ofertas →">Check Availability & Deals →</a>
+                    <a href="https://www.https://booking.comHola+Ola+Hostel+San+Juan+del+Sur" target="_blank" rel="nofollow noopener" class="btn" data-en="Check Availability & Deals →" data-es="Ver Disponibilidad y Ofertas →">Check Availability & Deals →</a>
                 </div>
             </article>
 
             <article class="card" data-region="americas">
-                <div class="card-img" style="background-image: url('https://unsplash.com');">
+                <div class="card-img" style="background-image: url('https://images.https://unsplash.comphoto-1566073771259-6a8506099945?auto=format&fit=crop&w=800&q=80');">
                     <span class="tag" data-en="Volcano Views" data-es="Vistas a Volcanes">Volcano Views</span>
                     <span class="price-badge" data-en="From $35/night" data-es="Desde $35/noche">From $35/night</span>
                 </div>
@@ -170,12 +178,12 @@
                             <li data-en="• Steps from Central Park" data-es="• A pasos del Parque Central">• Steps from Central Park</li>
                         </ul>
                     </div>
-                    <a href="https://booking.comMaya+Papaya+Antigua+Guatemala" target="_blank" rel="nofollow noopener" class="btn" data-en="Check Availability & Deals →" data-es="Ver Disponibilidad y Ofertas →">Check Availability & Deals →</a>
+                    <a href="https://www.https://booking.comMaya+Papaya+Antigua+Guatemala" target="_blank" rel="nofollow noopener" class="btn" data-en="Check Availability & Deals →" data-es="Ver Disponibilidad y Ofertas →">Check Availability & Deals →</a>
                 </div>
             </article>
 
             <article class="card" data-region="americas">
-                <div class="card-img" style="background-image: url('https://unsplash.com');">
+                <div class="card-img" style="background-image: url('https://images.https://unsplash.comphoto-1520250497591-112f2f40a3f4?auto=format&fit=crop&w=800&q=80');">
                     <span class="tag" data-en="Caribbean Island" data-es="Isla Caribeña">Caribbean Island</span>
                     <span class="price-badge" data-en="From $44/night" data-es="Desde $44/noche">From $44/night</span>
                 </div>
@@ -189,12 +197,12 @@
                             <li data-en="• Heart of Isla Colón" data-es="• En el corazón de Isla Colón">• Heart of Isla Colón</li>
                         </ul>
                     </div>
-                    <a href="https://booking.comSelina+Bocas+del+Toro" target="_blank" rel="nofollow noopener" class="btn" data-en="Check Availability & Deals →" data-es="Ver Disponibilidad y Ofertas →">Check Availability & Deals →</a>
+                    <a href="https://www.https://booking.comSelina+Bocas+del+Toro" target="_blank" rel="nofollow noopener" class="btn" data-en="Check Availability & Deals →" data-es="Ver Disponibilidad y Ofertas →">Check Availability & Deals →</a>
                 </div>
             </article>
 
             <article class="card" data-region="europe">
-                <div class="card-img" style="background-image: url('https://unsplash.com');">
+                <div class="card-img" style="background-image: url('https://images.https://unsplash.comphoto-1540541338287-41700207dee6?auto=format&fit=crop&w=800&q=80');">
                     <span class="tag" data-en="Best Value Hostel" data-es="Mejor Calidad-Precio">Best Value Hostel</span>
                     <span class="price-badge" data-en="From $38/night" data-es="Desde $38/noche">From $38/night</span>
                 </div>
@@ -208,12 +216,12 @@
                             <li data-en="• High-speed fiber WiFi" data-es="• WiFi de fibra óptica rápido">• High-speed fiber WiFi</li>
                         </ul>
                     </div>
-                    <a href="https://booking.comThe+Hat+Madrid" target="_blank" rel="nofollow noopener" class="btn" data-en="Check Availability & Deals →" data-es="Ver Disponibilidad y Ofertas →">Check Availability & Deals →</a>
+                    <a href="https://www.https://booking.comThe+Hat+Madrid" target="_blank" rel="nofollow noopener" class="btn" data-en="Check Availability & Deals →" data-es="Ver Disponibilidad y Ofertas →">Check Availability & Deals →</a>
                 </div>
             </article>
 
             <article class="card" data-region="americas">
-                <div class="card-img" style="background-image: url('https://unsplash.com');">
+                <div class="card-img" style="background-image: url('https://images.https://unsplash.comphoto-1537996194471-e657df975ab4?auto=format&fit=crop&w=800&q=80');">
                     <span class="tag" data-en="Digital Nomad Pick" data-es="Favorito Nómada Digital">Digital Nomad Pick</span>
                     <span class="price-badge" data-en="From $52/night" data-es="Desde $52/noche">From $52/night</span>
                 </div>
@@ -227,12 +235,12 @@
                             <li data-en="• Private suites & luxury dorms" data-es="• Suites privadas y habitaciones compartidas">• Private suites & luxury dorms</li>
                         </ul>
                     </div>
-                    <a href="https://booking.comLos+Patios+Hostel+Medellin" target="_blank" rel="nofollow noopener" class="btn" data-en="Check Availability & Deals →" data-es="Ver Disponibilidad y Ofertas →">Check Availability & Deals →</a>
+                    <a href="https://www.https://booking.comLos+Patios+Hostel+Medellin" target="_blank" rel="nofollow noopener" class="btn" data-en="Check Availability & Deals →" data-es="Ver Disponibilidad y Ofertas →">Check Availability & Deals →</a>
                 </div>
             </article>
 
             <article class="card" data-region="europe">
-                <div class="card-img" style="background-image: url('https://unsplash.com');">
+                <div class="card-img" style="background-image: url('https://images.https://unsplash.comphoto-1551882547-ff40c63fe5fa?auto=format&fit=crop&w=800&q=80');">
                     <span class="tag" data-en="Boutique Comfort" data-es="Confort Boutique">Boutique Comfort</span>
                     <span class="price-badge" data-en="From $65/night" data-es="Desde $65/noche">From $65/night</span>
                 </div>
@@ -246,12 +254,12 @@
                             <li data-en="• Heart of Cais do Sodré" data-es="• En el corazón de Cais do Sodré">• Heart of Cais do Sodré</li>
                         </ul>
                     </div>
-                    <a href="https://booking.comSelina+Secret+Garden+Lisbon" target="_blank" rel="nofollow noopener" class="btn" data-en="Check Availability & Deals →" data-es="Ver Disponibilidad y Ofertas →">Check Availability & Deals →</a>
+                    <a href="https://www.https://booking.comSelina+Secret+Garden+Lisbon" target="_blank" rel="nofollow noopener" class="btn" data-en="Check Availability & Deals →" data-es="Ver Disponibilidad y Ofertas →">Check Availability & Deals →</a>
                 </div>
             </article>
 
             <article class="card" data-region="americas">
-                <div class="card-img" style="background-image: url('https://unsplash.com');">
+                <div class="card-img" style="background-image: url('https://images.https://unsplash.comphoto-1518780664697-55e3ad937233?auto=format&fit=crop&w=800&q=80');">
                     <span class="tag" data-en="Beach & Relax" data-es="Playa y Descanso">Beach & Relax</span>
                     <span class="price-badge" data-en="From $48/night" data-es="Desde $48/noche">From $48/night</span>
                 </div>
@@ -265,12 +273,12 @@
                             <li data-en="• 10 mins bike ride to the beach" data-es="• A 10 min en bicicleta de la playa">• 10 mins bike ride to the beach</li>
                         </ul>
                     </div>
-                    <a href="https://booking.comMayan+Monkey+Tulum" target="_blank" rel="nofollow noopener" class="btn" data-en="Check Availability & Deals →" data-es="Ver Disponibilidad y Ofertas →">Check Availability & Deals →</a>
+                    <a href="https://www.https://booking.comMayan+Monkey+Tulum" target="_blank" rel="nofollow noopener" class="btn" data-en="Check Availability & Deals →" data-es="Ver Disponibilidad y Ofertas →">Check Availability & Deals →</a>
                 </div>
             </article>
 
             <article class="card" data-region="asia">
-                <div class="card-img" style="background-image: url('https://unsplash.com');">
+                <div class="card-img" style="background-image: url('https://images.https://unsplash.comphoto-1563911302283-d2bc129e7570?auto=format&fit=crop&w=800&q=80');">
                     <span class="tag" data-en="Tropical Paradise" data-es="Paraíso Tropical">Tropical Paradise</span>
                     <span class="price-badge" data-en="From $42/night" data-es="Desde $42/noche">From $42/night</span>
                 </div>
@@ -284,12 +292,12 @@
                             <li data-en="• Walkable to top cafes & surf" data-es="• Cerca de los mejores cafés y surf">• Walkable to top cafes & surf</li>
                         </ul>
                     </div>
-                    <a href="https://booking.comKos+One+Hostel+Canggu" target="_blank" rel="nofollow noopener" class="btn" data-en="Check Availability & Deals →" data-es="Ver Disponibilidad y Ofertas →">Check Availability & Deals →</a>
+                    <a href="https://www.https://booking.comKos+One+Hostel+Canggu" target="_blank" rel="nofollow noopener" class="btn" data-en="Check Availability & Deals →" data-es="Ver Disponibilidad y Ofertas →">Check Availability & Deals →</a>
                 </div>
             </article>
 
             <article class="card" data-region="europe">
-                <div class="card-img" style="background-image: url('https://unsplash.com');">
+                <div class="card-img" style="background-image: url('https://images.https://unsplash.comphoto-1529290130-4ca3753253ae?auto=format&fit=crop&w=800&q=80');">
                     <span class="tag" data-en="Design & Location" data-es="Diseño y Ubicación">Design & Location</span>
                     <span class="price-badge" data-en="From $58/night" data-es="Desde $58/noche">From $58/night</span>
                 </div>
@@ -303,12 +311,12 @@
                             <li data-en="• 24/7 reception & fast WiFi" data-es="• Recepción 24/7 y WiFi rápido">• 24/7 reception & fast WiFi</li>
                         </ul>
                     </div>
-                    <a href="https://booking.comGenerator+Barcelona" target="_blank" rel="nofollow noopener" class="btn" data-en="Check Availability & Deals →" data-es="Ver Disponibilidad y Ofertas →">Check Availability & Deals →</a>
+                    <a href="https://www.https://booking.comGenerator+Barcelona" target="_blank" rel="nofollow noopener" class="btn" data-en="Check Availability & Deals →" data-es="Ver Disponibilidad y Ofertas →">Check Availability & Deals →</a>
                 </div>
             </article>
 
             <article class="card" data-region="americas">
-                <div class="card-img" style="background-image: url('https://unsplash.com');">
+                <div class="card-img" style="background-image: url('https://images.https://unsplash.comphoto-1499793983690-e29da59ef1c2?auto=format&fit=crop&w=800&q=80');">
                     <span class="tag" data-en="Urban Escape" data-es="Escapada Urbana">Urban Escape</span>
                     <span class="price-badge" data-en="From $45/night" data-es="Desde $45/noche">From $45/night</span>
                 </div>
@@ -322,12 +330,12 @@
                             <li data-en="• Breakfast included & comfy beds" data-es="• Desayuno incluido y camas cómodas">• Breakfast included & comfy beds</li>
                         </ul>
                     </div>
-                    <a href="https://booking.comCasa+Pepe+Mexico+City" target="_blank" rel="nofollow noopener" class="btn" data-en="Check Availability & Deals →" data-es="Ver Disponibilidad y Ofertas →">Check Availability & Deals →</a>
+                    <a href="https://www.https://booking.comCasa+Pepe+Mexico+City" target="_blank" rel="nofollow noopener" class="btn" data-en="Check Availability & Deals →" data-es="Ver Disponibilidad y Ofertas →">Check Availability & Deals →</a>
                 </div>
             </article>
 
             <article class="card" data-region="asia">
-                <div class="card-img" style="background-image: url('https://unsplash.com');">
+                <div class="card-img" style="background-image: url('https://images.https://unsplash.comphoto-1512918728675-ed5a9ecdebfd?auto=format&fit=crop&w=800&q=80');">
                     <span class="tag" data-en="Modern Comfort" data-es="Confort Moderno">Modern Comfort</span>
                     <span class="price-badge" data-en="From $34/night" data-es="Desde $34/noche">From $34/night</span>
                 </div>
@@ -341,12 +349,12 @@
                             <li data-en="• Quiet sleep pods & strong AC" data-es="• Cápsulas silenciosas y aire acondicionado">• Quiet sleep pods & strong AC</li>
                         </ul>
                     </div>
-                    <a href="https://booking.comBed+Station+Hostel+Khaosan+Bangkok" target="_blank" rel="nofollow noopener" class="btn" data-en="Check Availability & Deals →" data-es="Ver Disponibilidad y Ofertas →">Check Availability & Deals →</a>
+                    <a href="https://www.https://booking.comBed+Station+Hostel+Khaosan+Bangkok" target="_blank" rel="nofollow noopener" class="btn" data-en="Check Availability & Deals →" data-es="Ver Disponibilidad y Ofertas →">Check Availability & Deals →</a>
                 </div>
             </article>
 
             <article class="card" data-region="europe">
-                <div class="card-img" style="background-image: url('https://unsplash.com');">
+                <div class="card-img" style="background-image: url('https://images.https://unsplash.comphoto-1503899036084-c55cdd92da26?auto=format&fit=crop&w=800&q=80');">
                     <span class="tag" data-en="Historic Charm" data-es="Encanto Histórico">Historic Charm</span>
                     <span class="price-badge" data-en="From $62/night" data-es="Desde $62/noche">From $62/night</span>
                 </div>
@@ -360,12 +368,12 @@
                             <li data-en="• Spacious private & shared rooms" data-es="• Habitaciones amplias privadas y compartidas">• Spacious private & shared rooms</li>
                         </ul>
                     </div>
-                    <a href="https://booking.comThe+RomeHello+Rome" target="_blank" rel="nofollow noopener" class="btn" data-en="Check Availability & Deals →" data-es="Ver Disponibilidad y Ofertas →">Check Availability & Deals →</a>
+                    <a href="https://www.https://booking.comThe+RomeHello+Rome" target="_blank" rel="nofollow noopener" class="btn" data-en="Check Availability & Deals →" data-es="Ver Disponibilidad y Ofertas →">Check Availability & Deals →</a>
                 </div>
             </article>
 
             <article class="card" data-region="americas">
-                <div class="card-img" style="background-image: url('https://unsplash.com');">
+                <div class="card-img" style="background-image: url('https://images.https://unsplash.comphoto-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80');">
                     <span class="tag" data-en="Surf & Nature" data-es="Surf y Naturaleza">Surf & Nature</span>
                     <span class="price-badge" data-en="From $55/night" data-es="Desde $55/noche">From $55/night</span>
                 </div>
@@ -379,12 +387,12 @@
                             <li data-en="• Pool & wellness restaurant" data-es="• Piscina y restaurante saludable">• Pool & wellness restaurant</li>
                         </ul>
                     </div>
-                    <a href="https://booking.comSelina+Santa+Teresa+North" target="_blank" rel="nofollow noopener" class="btn" data-en="Check Availability & Deals →" data-es="Ver Disponibilidad y Ofertas →">Check Availability & Deals →</a>
+                    <a href="https://www.https://booking.comSelina+Santa+Teresa+North" target="_blank" rel="nofollow noopener" class="btn" data-en="Check Availability & Deals →" data-es="Ver Disponibilidad y Ofertas →">Check Availability & Deals →</a>
                 </div>
             </article>
 
             <article class="card" data-region="europe">
-                <div class="card-img" style="background-image: url('https://unsplash.com');">
+                <div class="card-img" style="background-image: url('https://images.https://unsplash.comphoto-1518105779142-d975f22f1b0a?auto=format&fit=crop&w=800&q=80');">
                     <span class="tag" data-en="Canal Views" data-es="Vistas al Canal">Canal Views</span>
                     <span class="price-badge" data-en="From $75/night" data-es="Desde $75/noche">From $75/night</span>
                 </div>
@@ -398,12 +406,12 @@
                             <li data-en="• Live music & quiet study areas" data-es="• Música en vivo y zonas tranquilas">• Live music & quiet study areas</li>
                         </ul>
                     </div>
-                    <a href="https://booking.comClinkNOORD+Amsterdam" target="_blank" rel="nofollow noopener" class="btn" data-en="Check Availability & Deals →" data-es="Ver Disponibilidad y Ofertas →">Check Availability & Deals →</a>
+                    <a href="https://www.https://booking.comClinkNOORD+Amsterdam" target="_blank" rel="nofollow noopener" class="btn" data-en="Check Availability & Deals →" data-es="Ver Disponibilidad y Ofertas →">Check Availability & Deals →</a>
                 </div>
             </article>
 
             <article class="card" data-region="asia">
-                <div class="card-img" style="background-image: url('https://unsplash.com');">
+                <div class="card-img" style="background-image: url('https://images.https://unsplash.comphoto-1544551763-46a013bb70d5?auto=format&fit=crop&w=800&q=80');">
                     <span class="tag" data-en="Smart Pods" data-es="Cápsulas Inteligentes">Smart Pods</span>
                     <span class="price-badge" data-en="From $46/night" data-es="Desde $46/noche">From $46/night</span>
                 </div>
@@ -417,7 +425,7 @@
                             <li data-en="• Free evening beer & coworking lounge" data-es="• Cerveza gratis por la tarde y coworking">• Free evening beer & coworking lounge</li>
                         </ul>
                     </div>
-                    <a href="https://booking.comThe+Millennials+Shibuya+Tokyo" target="_blank" rel="nofollow noopener" class="btn" data-en="Check Availability & Deals →" data-es="Ver Disponibilidad y Ofertas →">Check Availability & Deals →</a>
+                    <a href="https://www.https://booking.comThe+Millennials+Shibuya+Tokyo" target="_blank" rel="nofollow noopener" class="btn" data-en="Check Availability & Deals →" data-es="Ver Disponibilidad y Ofertas →">Check Availability & Deals →</a>
                 </div>
             </article>
 
@@ -431,6 +439,21 @@
     </footer>
 
     <script>
+                window.addEventListener('DOMContentLoaded', () => {
+            const today = new Date();
+            const t1 = new Date(today); t1.setDate(today.getDate() + 1);
+            const t2 = new Date(today); t2.setDate(today.getDate() + 4);
+            if(document.getElementById('checkIn')) document.getElementById('checkIn').value = t1.toISOString().split('T')[0];
+            if(document.getElementById('checkOut')) document.getElementById('checkOut').value = t2.toISOString().split('T')[0];
+        });
+        function searchGlobalHotels(e) {
+            e.preventDefault();
+            const dest = encodeURIComponent(document.getElementById('globalDest').value.trim());
+            const ci = document.getElementById('checkIn').value;
+            const co = document.getElementById('checkOut').value;
+            const g = document.getElementById('guests').value;
+            window.open('https://www.https://booking.com' + dest + '&checkin=' + ci + '&checkout=' + co + '&group_adults=' + g, '_blank', 'noopener');
+        }
         let currentLang = 'en';
         let currentRegion = 'all';
 
@@ -452,7 +475,7 @@
         }
 
         function applyFilters() {
-            const query = document.getElementById('searchInput').value.toLowerCase();
+            const elS = document.getElementById('searchInput'); const query = elS ? elS.value.toLowerCase() : '';
             const cards = document.querySelectorAll('.card');
             let visible = 0;
 
