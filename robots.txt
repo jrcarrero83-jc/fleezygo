@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://fleezygo.comsitemap.xml
+Sitemap: https://fleezygo.com/sitemap.xml
