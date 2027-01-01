@@ -226,6 +226,7 @@ for s in STAYS:
 html_template = f"""<!DOCTYPE html>
 <html lang="en">
 <head>
+    <meta name="google-site-verification" content="zI6g3WgUDETQVyQc8SlVA_X4EbemyAOso5xOk8ZuDCs" />
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>FleezyGo | Handpicked Stays, Hostels & Hotels Worldwide</title>
@@ -435,6 +436,7 @@ with open("index.html", "w", encoding="utf-8") as f:
     f.write(html_template)
 
 print("Exito total: index.html limpio generado.")
+
 
 
 
